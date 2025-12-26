@@ -1,0 +1,9 @@
+{
+  "extraLang": {
+    "dataview": true,
+    "dataviewjs": false,
+    "java": true,
+    "python": false
+  },
+  "defaultTitle": "(x)"
+}

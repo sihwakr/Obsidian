@@ -1,0 +1,11 @@
+{
+  "accentColor": "#65a3fb",
+  "cssTheme": "Minimal",
+  "theme": "moonstone",
+  "interfaceFontFamily": "Inter,Arial Black",
+  "enabledCssSnippets": [
+    "Label callout",
+    "Minimal callout",
+    "Timeline callout"
+  ]
+}
